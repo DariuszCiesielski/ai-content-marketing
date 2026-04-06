@@ -1,5 +1,9 @@
 🇬🇧 [English](README.md) | 🇵🇱 [Polski](README.pl.md)
 
+![Last updated](https://img.shields.io/badge/Last%20updated-April%202026-blue)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-brightgreen.svg)
+
 # AI Content Marketing — Podręcznik
 
 > Od briefu do publikacji — kompletny pipeline content marketingowy wspomagany AI dla firm.
@@ -49,6 +53,18 @@ Realne przykłady do adaptacji:
 2. **Jakość briefu = jakość outputu** — bzdury na wejściu, bzdury na wyjściu
 3. **Edytuj wszystko** — drafty AI wymagają ludzkiej weryfikacji (fakty, ton, głos marki)
 4. **Mierz i iteruj** — używaj analityki, żeby podwajać to, co działa
+
+## Powiązane repozytoria
+
+- [ai-automatyzacja-biznesu](https://github.com/DariuszCiesielski/ai-automatyzacja-biznesu/blob/main/README.pl.md) — przepisy na automatyzacje AI dla operacji biznesowych
+- [strategia-marketingowa-ai](https://github.com/DariuszCiesielski/strategia-marketingowa-ai/blob/main/README.pl.md) — strategiczny framework stojący za egzekucją marketingu AI
+- [ai-workflow-automations](https://github.com/DariuszCiesielski/ai-workflow-automations/blob/main/README.pl.md) — gotowe automatyzacje workflow dla contentu i researchu
+
+## Bądź w kontakcie
+
+- **Newsletter**: [AI w Biznesie](https://aiwbiznesie.pl)
+- **LinkedIn**: [Dariusz Ciesielski](https://www.linkedin.com/in/dariuszciesielski/)
+- **Więcej repozytoriów**: [DariuszCiesielski na GitHub](https://github.com/DariuszCiesielski)
 
 ## Licencja
 
