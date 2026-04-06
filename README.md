@@ -1,6 +1,10 @@
 🇬🇧 [English](README.md) | 🇵🇱 [Polski](README.pl.md)
 
-# AI Content Marketing Playbook
+![Last updated](https://img.shields.io/badge/Last%20updated-April%202026-blue)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-brightgreen.svg)
+
+# AI Content Marketing Playbook for Small Businesses
 
 > From brief to publication — a complete AI-powered content pipeline for businesses.
 
@@ -64,6 +68,18 @@ Real-world examples you can adapt:
 ## Contributing
 
 Found an error? Have a better process? PRs welcome. All content is in Polish (this is a Polish market playbook), but the README is in English for discoverability.
+
+## Related Repositories
+
+- [ai-automatyzacja-biznesu](https://github.com/DariuszCiesielski/ai-automatyzacja-biznesu) — AI automation recipes for business operations
+- [strategia-marketingowa-ai](https://github.com/DariuszCiesielski/strategia-marketingowa-ai) — strategic framework behind AI marketing execution
+- [ai-workflow-automations](https://github.com/DariuszCiesielski/ai-workflow-automations) — reusable workflow automations for content and intelligence
+
+## Stay Connected
+
+- **Newsletter**: [AI w Biznesie](https://aiwbiznesie.pl)
+- **LinkedIn**: [Dariusz Ciesielski](https://www.linkedin.com/in/dariuszciesielski/)
+- **More repositories**: [DariuszCiesielski on GitHub](https://github.com/DariuszCiesielski)
 
 ## License
 
