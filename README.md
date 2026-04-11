@@ -1,86 +1,79 @@
-🇬🇧 [English](README.md) | 🇵🇱 [Polski](README.pl.md)
+<p align="center">
+  <strong>Content marketing z AI — poradnik dla firm</strong><br/>
+  Od briefu do publikacji — kompletny pipeline tworzenia treści z wykorzystaniem narzędzi AI.
+</p>
 
-![Last updated](https://img.shields.io/badge/Last%20updated-April%202026-blue)
-![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
-![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-brightgreen.svg)
+<p align="center">
+  <img src="https://img.shields.io/badge/Język-Polski-red" alt="Polski" />
+  <img src="https://img.shields.io/badge/Licencja-MIT-green" alt="MIT" />
+  <img src="https://img.shields.io/badge/Rozdziałów-8-blue" alt="8 rozdziałów" />
+  <img src="https://img.shields.io/badge/Szablonów-3-orange" alt="3 szablony" />
+</p>
 
-# AI Content Marketing Playbook for Small Businesses
+## Dlaczego to ważne
 
-> From brief to publication — a complete AI-powered content pipeline for businesses.
+| Fakt | Kontekst |
+|------|----------|
+| Content marketing z AI: **5x szybsze tworzenie** treści | Od researchu po publikację |
+| SEO z AI: **3x lepsze wyniki** pozycjonowania | Dzięki analizie intencji i optymalizacji |
+| Koszt artykułu: **50 zł vs 500–1 500 zł** w agencji | Przy zachowaniu porównywalnej jakości |
 
-## What is this?
+Praktyczny poradnik krok po kroku. Bez teorii, bez lania wody — tylko procesy, które możesz wdrożyć dziś.
 
-A practical, step-by-step playbook for small and medium businesses that want to leverage AI tools in their content marketing workflow. No fluff, no theory — just actionable processes you can implement today.
+## Co zawiera
 
-## Who is this for?
+### Poradnik (8 rozdziałów)
 
-- Small business owners who create content themselves
-- Marketing teams of 1-3 people
-- Freelance content creators and copywriters
-- Anyone who wants to produce more content, faster, without sacrificing quality
+| # | Rozdział | Czego się dowiesz |
+|---|----------|-------------------|
+| 01 | [Strategia contentowa](playbook/01-strategia-contentowa.md) | Filary treści, kalendarz, dystrybucja |
+| 02 | [Brief do artykułu](playbook/02-brief-do-artykulu.md) | Jak pisać briefy, żeby AI generowało dobry tekst |
+| 03 | [Pipeline treści](playbook/03-pipeline-tresci.md) | Research → szkic → draft → edycja → publikacja |
+| 04 | [SEO z AI](playbook/04-seo-z-ai.md) | Optymalizacja z NeuronWriter, Surfer i innymi |
+| 05 | [Social media](playbook/05-social-media-content.md) | Przerabianie artykułów na posty social media |
+| 06 | [Grafiki i wizualizacje](playbook/06-grafiki-i-wizualizacje.md) | Generowanie obrazów: Midjourney, DALL-E, Placid |
+| 07 | [Newsletter](playbook/07-newsletter.md) | Strategia i automatyzacja newslettera |
+| 08 | [Analityka](playbook/08-analityka.md) | Mierzenie wyników i insighty z AI |
 
-## Playbook Structure
+### Szablony gotowe do użycia
 
-| # | Chapter | What you'll learn |
-|---|---------|-------------------|
-| 01 | [Content Strategy](playbook/01-strategia-contentowa.md) | How to build a content strategy with AI: pillars, calendar, distribution |
-| 02 | [Article Briefs](playbook/02-brief-do-artykulu.md) | Writing effective briefs for AI content generation |
-| 03 | [Content Pipeline](playbook/03-pipeline-tresci.md) | End-to-end: research → outline → draft → edit → publish |
-| 04 | [SEO with AI](playbook/04-seo-z-ai.md) | SEO optimization using AI tools (NeuronWriter, Surfer, etc.) |
-| 05 | [Social Media](playbook/05-social-media-content.md) | Repurposing long-form content into social media posts |
-| 06 | [Graphics & Visuals](playbook/06-grafiki-i-wizualizacje.md) | AI image generation for content (Midjourney, DALL-E, Placid) |
-| 07 | [Newsletter](playbook/07-newsletter.md) | Newsletter strategy and automation |
-| 08 | [Analytics](playbook/08-analityka.md) | Content performance analytics and AI-powered insights |
+- [Brief do artykułu](templates/brief-template.md) — ustrukturyzowany brief na dowolny temat
+- [Kalendarz treści](templates/content-calendar.md) — szablon planowania miesięcznego
+- [Plan social media](templates/social-media-plan.md) — tygodniowy harmonogram publikacji
 
-## Templates
+### Przykłady z praktyki
 
-Ready-to-use templates to speed up your workflow:
+- [Struktura artykułu SEO](examples/przyklad-artykul-seo.md) — kompletny outline z elementami SEO
+- [Szablony postów LinkedIn](examples/przyklad-post-linkedin.md) — 5 sprawdzonych formatów B2B
 
-- [Article Brief Template](templates/brief-template.md) — structured brief for any article
-- [Content Calendar](templates/content-calendar.md) — monthly planning template
-- [Social Media Plan](templates/social-media-plan.md) — weekly posting schedule
+### Rekomendowany stack narzędzi
 
-## Examples
-
-Real-world examples you can adapt:
-
-- [SEO Article Structure](examples/przyklad-artykul-seo.md) — complete article outline with SEO elements
-- [LinkedIn Post Templates](examples/przyklad-post-linkedin.md) — 5 proven B2B post formats
-
-## Key Principles
-
-1. **AI is an accelerator, not a replacement** — you bring the expertise, AI handles the grunt work
-2. **Brief quality = output quality** — garbage in, garbage out applies to AI too
-3. **Edit everything** — AI drafts need human review for accuracy, tone, and brand voice
-4. **Measure and iterate** — use analytics to double down on what works
-
-## Tech Stack We Recommend
-
-| Category | Tools |
-|----------|-------|
-| Writing | ChatGPT, Claude, Jasper |
+| Kategoria | Narzędzia |
+|-----------|-----------|
+| Pisanie | ChatGPT, Claude, Jasper |
 | SEO | NeuronWriter, Surfer SEO, Ahrefs |
-| Graphics | Midjourney, DALL-E 3, Placid, Canva AI |
-| Social | Buffer, Postiz, native schedulers |
+| Grafika | Midjourney, DALL-E 3, Placid, Canva AI |
+| Social | Buffer, Postiz, natywne schedulery |
 | Newsletter | MailerLite, ConvertKit, Brevo |
-| Analytics | Google Analytics 4, Search Console, Hotjar |
+| Analityka | Google Analytics 4, Search Console, Hotjar |
 
-## Contributing
+## Dla kogo
 
-Found an error? Have a better process? PRs welcome. All content is in Polish (this is a Polish market playbook), but the README is in English for discoverability.
+- ✅ Właściciele małych firm, którzy sami tworzą treści
+- ✅ Zespoły marketingowe 1–3 osoby szukające skalowalnego procesu
+- ✅ Freelancerzy i copywriterzy chcący przyspieszyć pracę z AI
+- ✅ Każdy, kto chce produkować więcej treści, szybciej, bez utraty jakości
 
-## Related Repositories
+## Chcesz to wdrożyć?
 
-- [ai-automatyzacja-biznesu](https://github.com/DariuszCiesielski/ai-automatyzacja-biznesu) — AI automation recipes for business operations
-- [strategia-marketingowa-ai](https://github.com/DariuszCiesielski/strategia-marketingowa-ai) — strategic framework behind AI marketing execution
-- [ai-workflow-automations](https://github.com/DariuszCiesielski/ai-workflow-automations) — reusable workflow automations for content and intelligence
+Wiedza jest darmowa. Wdrożenie wymaga narzędzi.
 
-## Stay Connected
+👉 **[Content Marketing Hub](https://content-marketing-hub-psi.vercel.app)** — narzędzie do zarządzania pipeline'em treści
 
-- **Newsletter**: [AI w Biznesie](https://aiwbiznesie.pl)
-- **LinkedIn**: [Dariusz Ciesielski](https://www.linkedin.com/in/dariuszciesielski/)
-- **More repositories**: [DariuszCiesielski on GitHub](https://github.com/DariuszCiesielski)
+👉 **[Umów rozmowę](https://aiwbiznesie.online/kontakt/)** — pomogę zbudować proces content marketingu z AI dla Twojej firmy
 
-## License
+## Licencja
 
-MIT — use freely, share freely. Attribution appreciated but not required.
+MIT
+
+<p align="center"><sub>Zbudowane przez <a href="https://aiwbiznesie.online">AI w Biznesie</a></sub></p>
